@@ -168,7 +168,7 @@ public:
 		@see `Camera::Draw()`
 		@see `Output::Print()`
 		@see `Engine::noGameLoopMode`
-		@see [Tutorial chapter 5](https://github.com/TheRealKaup/KTech/blob/master/documentation/tutorial/tutorial.md#chapters): no-game-loop mode example that uses this function
+		@see [Tutorial chapter 5](https://github.com/TheRealKaup/KTech/blob/main/documentation/tutorial/tutorial.md#chapters): no-game-loop mode example that uses this function
 	*/
 	void RenderDrawPrint();
 

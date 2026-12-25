@@ -6,6 +6,7 @@ This document contains answers for ~~frequently~~ potentially asked questions.
 - [Q\&A](#qa)
 	- [How to build KTech (with Premake)?](#how-to-build-ktech-with-premake)
 	- [How to build your own KTech game (with Premake)?](#how-to-build-your-own-ktech-game-with-premake)
+	- [How to build the Doxygen documentation?](#how-to-build-the-doxygen-documentation)
 	- [How to run the game examples?](#how-to-run-the-game-examples)
 	- [How do the development configurations work?](#how-do-the-development-configurations-work)
 	- [How does the licensing work?](#how-does-the-licensing-work)
@@ -73,6 +74,12 @@ To generate the build files for KTech and your game, ensure Premake is installed
 To then generate binary files with GNU Make, run the command `make -C build/`, and they will be outputted to `build/bin/`.
 
 The "Debug" configuration, on KTech's end, enables debug symbols and intentionally doesn't hide the terminal cursor to improve GDB usage. The "Release" configuration leaves debug symbols disabled and hides the terminal cursor.
+
+## How to build the Doxygen documentation?
+
+Ensure Doxygen is installed and run `doxygen documentation/doxygen/Doxyfile`, which will output the HTML documentation to `build/doxygen/html`. You can then open `build/doxygen/html/index.html` in your browser.
+
+Note that the `main` branch of KTech hosts its Doxygen documentation on [GitHub pages](https://therealkaup.github.io/KTech/).
 
 ## How to run the game examples?
 

@@ -86,10 +86,10 @@ public:
 			- Doesn't disable selecting text.
 			- Doesn't switch to us-ascii input (code page 20127).
 
-		The most significant change is the input-loop thread not starting, which is the thread that collects user input for later distribution by `Input::CallCallbacks()`: this change allows you to wait for user input yourself with something like `std::cin`. The rest of the changes mean the terminal will behave like a shell rather than a game. All of this allows you to write a test program without the burden of a game loop. [Tutorial chapter 5](https://github.com/TheRealKaup/KTech/blob/master/documentation/tutorial/tutorial.md#chapters) is an example of such program that enables this mode and doesn't use a game loop paradigm.
+		The most significant change is the input-loop thread not starting, which is the thread that collects user input for later distribution by `Input::CallCallbacks()`: this change allows you to wait for user input yourself with something like `std::cin`. The rest of the changes mean the terminal will behave like a shell rather than a game. All of this allows you to write a test program without the burden of a game loop. [Tutorial chapter 5](https://github.com/TheRealKaup/KTech/blob/main/documentation/tutorial/tutorial.md#chapters) is an example of such program that enables this mode and doesn't use a game loop paradigm.
 
 		@see `Engine::Engine()`
-		@see [Tutorial chapter 5](https://github.com/TheRealKaup/KTech/blob/master/documentation/tutorial/tutorial.md#chapters)
+		@see [Tutorial chapter 5](https://github.com/TheRealKaup/KTech/blob/main/documentation/tutorial/tutorial.md#chapters)
 	*/
 	const bool noGameLoopMode;
 
